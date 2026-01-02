@@ -1,0 +1,87 @@
+{
+  "healthNews": [
+    {
+      "id": 1,
+      "category": "Health",
+      "image": "./public/HealthLibrary/All/Health/Deafblindness.png",
+      "title": "International Day Of Persons With Disabilities 2025",
+      "description": "Every year on December 3, the world observes the International Day of Persons with Disabilities. A day dedicated to raising awareness and fostering understanding.",
+      "readMore": "Read more",
+      "link": "/health-library/post/international-day-of-persons-with-disabilities-2025"
+    },
+    {
+      "id": 2,
+      "category": "Health",
+      "image": "../public/HealthLibrary/All/Health/AIDS.png",
+      "title": "World AIDS Day 2025: Theme, Significance And New Advances",
+      "description": "Every year on December 1st, World AIDS Day brings to the fore a call for worldwide awareness, compassion and action on behalf of millions affected.",
+      "readMore": "Read more",
+      "link": "/health-library/post/world-aids-day-2025-theme-significance"
+    },
+    {
+      "id": 3,
+      "category": "Health",
+      "image": "./public/HealthLibrary/All/Health/Newborn.png",
+      "title": "Newborn Care Week 2025: Theme, Significance And 7-Day Guide",
+      "description": "The first week of your baby’s life is pure magic, overflowing with delight, awe, and healthy amounts of nervous anxiety.",
+      "readMore": "Read more",
+      "link": "/health-library/post/newborn-care-week-2025-theme-significance"
+    },
+    {
+      "id": 4,
+      "category": "Health",
+      "image": "./public/HealthLibrary/All/Health/Antimicrobial.png",
+      "title": "World Antimicrobial Awareness Week 2025: Theme & Significance",
+      "description": "World Antimicrobial Awareness Week (WAAW) is observed from November 18 to 24 to raise awareness regarding antimicrobial resistance.",
+      "readMore": "Read more",
+      "link": "/health-library/post/world-antimicrobial-awareness-week-2025"
+    },
+     {
+      "id": 5,
+      "category": "Health",
+      "image": "./public/HealthLibrary/All/Health/heart Day.png",
+      "title": "World Heart Day 2025: Tips To Keep Your Heart Healthy",
+      "description": "World Heart Day emphasizes adopting a heart-healthy lifestyle through diet, exercise and stress management.",
+      "readMore": "Read more",
+      "link": "/health-library/post/world-heart-day-2025"
+    },
+    {
+      "id": 6,
+      "category": "Health",
+      "image": "./public/HealthLibrary/All/Health/November 17.png",
+      "title": "World Prematurity Day 2025: Theme, 10 Essential Signs & Facts",
+      "description": "Every year, on November 17th, the world joins hands and observes World Prematurity Day, a global health event with a purpose to give prominence to preterm birth and its challenges.",
+      "readMore": "Read more",
+      "link": "/health-library/post/world-prematurity-day-2025-theme-signs-facts"
+    },
+    {
+      "id": 7,
+      "category": "Health",
+      "image": "./public/HealthLibrary/All/Health/Constipation.png",
+      "title": "Constipation Awareness Month 2025: Significance And Prevention Tips",
+      "description": "Constipation is one of the most common health conditions affecting people worldwide, yet it is one of the least addressed digestive issues across the globe.",
+      "readMore": "Read more",
+      "link": "/health-library/post/constipation-awareness-month-2025"
+    },
+    {
+      "id": 8,
+      "category": "Health",
+      "image": "./public/HealthLibrary/All/Health/Diabetes Day.png",
+      "title": "World Diabetes Day 2025: Symptoms, Prevention And Care",
+      "description": "World Diabetes Day focuses on diabetes prevention, early diagnosis and effective management strategies.",
+      "readMore": "Read more",
+      "link": "/health-library/post/world-diabetes-day-2025"
+    },
+    {
+      "id": 9,
+      "category": "Health",
+      "image": "./public/HealthLibrary/All/Health/Yoga.png",
+      "title": "International Yoga Day 2025: Benefits For Mind And Body",
+      "description": "International Yoga Day highlights the benefits of yoga in improving flexibility, mental peace and overall health.",
+      "readMore": "Read more",
+      "link": "/health-library/post/international-yoga-day-2025"
+    }
+    
+  ]
+}
+

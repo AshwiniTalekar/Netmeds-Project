@@ -1,0 +1,55 @@
+   {
+      "healthLibrary": {
+         "categories": [
+            {
+               "id": "ailments",
+               "title": "Ailments",
+               "items": [
+                  {
+                     "id": 1,
+                     "image": "./public/HealthLibrary/Beauty & Fitness/Dry hair.png",
+                     "title": "Spring Water: Nutrition, Health Benefits, Uses, So...",
+                     "Description": "The market is brimming with plenty of hydration options and choosing the best source of water for optimising your overall health and well-being,may b",
+                     "link": "https://www.netmeds.com/c/health-library/post/spring-water-nutrition-health-benefits-uses-sources-and-types"
+                  },
+                  {
+                     "id": 2,
+                     "image": "./public/HealthLibrary/All/all/Dry hair.png",
+                     "title": "Dry Hair In Winter? 5 Nourishing DIY Masks For Dee..",
+                     "Description": "If your hair could talk, especially on cold, dry winter days, it would probably scream for some serious hydration. The cold winds, low humidity, and",
+                     "link": "https://www.netmeds.com/c/health-library/post/dry-hair-in-winter-5-nourishing-diy-masks-for-deep-moisture-and-shine-infographics"
+                  },
+                  {
+                     "id": 3,
+                     "image": "./public/HealthLibrary/All/all/kanakasava.png",
+                     "title": "Kanakasava: Benefits, Uses, Ingredients, Dosage A..",
+                     "Description": "Kanakasava is a traditional Ayurvedic fermented formulation widely used for managing respiratory conditions such as chronic cough,asthma",
+                     "link": "https://www.netmeds.com/c/health-library/post/kanakasava-benefits-uses-ingredients-dosage-and-side-effects"
+                  },
+                  {
+                     "id": 4,
+                     "title": "Troubled With Irritable Bowel Syndrome? 5 Proven Y..",
+                     "image": "./public/HealthLibrary/All/all/irritable.png",
+                     "Description": "With more and more people getting roped into the sedentary style of life, gastrointestinal anomalies have been one of the most reported problems in",
+                     "link": "https://www.netmeds.com/c/health-library/post/troubled-with-irritable-bowel-syndrome-5-proven-yoga-poses-to-remedy-this-gastric-issue-naturally"
+                  },
+                  {
+                     "id": 5,
+                     "title": "Inulin For Pets: Benefits, Uses, Dosage, And Safety..",
+                     "image": "./public/HealthLibrary/All/all/Inuline for pets.png",
+                     "Description": "When it comes to pet digestive health, even small nutritional adjustments can significantly improve comfort and vitality. From an array of pet health",
+                     "link": "https://www.netmeds.com/c/health-library/post/inulin-for-pets-benefits-uses-dosage-and-safety-tips-for-better-digestive-health"
+                  },
+                  {
+                     "id": 6,
+                     "image": "./public/HealthLibrary/All/all/Dragons Blood.png",
+                     "title": "Dragon’s Blood Tree (Dracaena cinnabari): Health B..",
+                     "Description": "The Dragon’s Blood Tree (Dracaena cinnabari) is one of nature’s most fascinating plants, known for its striking umbrella-shaped crown and the deep red",
+                     "link": "https://www.netmeds.com/c/health-library/post/dragons-blood-tree-dracaena-cinnabari-health-benefits-medicinal-uses-dosage-side-effects-and-precautions"
+                  }
+               ]
+            }
+           
+         ]
+      }
+   }

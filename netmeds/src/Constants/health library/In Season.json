@@ -1,0 +1,185 @@
+{
+  "inSeason": [
+    {
+      "id": 1,
+      "category": "In Season",
+      "image": "./public/HealthLibrary/All/In Season/Corn.png",
+      "title": "Is Corn Good for Diabetes? Discover Nutrition, Health Benefits",
+      "description": "Corn, also known as maize, is one of the most widely consumed cereals across the globe. It is rich in fiber, vitamins and antioxidants.",
+      "readMore": "Read more",
+      "link": "/health-library/post/is-corn-good-for-diabetes"
+    },
+    {
+      "id": 2,
+      "category": "In Season",
+      "image": "./public/HealthLibrary/All/In Season/Coconut.png",
+      "title": "Does Eating Coconut Meat Help Manage Thyroid Disorder?",
+      "description": "The thyroid gland is a vital organ that plays a key role in regulating metabolism. Coconut meat contains healthy fats that support energy levels.",
+      "readMore": "Read more",
+      "link": "/health-library/post/coconut-meat-thyroid-disorder"
+    },
+    {
+      "id": 3,
+      "category": "In Season",
+      "image": "./public/HealthLibrary/All/In Season/Lactic Acid.png",
+      "title": "Is Lactic Acid In Food Good Or Bad For Health?",
+      "description": "Lactic acid is formed during fermentation and is widely used as a food preservative. It supports digestion and gut health.",
+      "readMore": "Read more",
+      "link": "/health-library/post/lactic-acid-food-good-or-bad"
+    },
+    {
+      "id": 4,
+      "category": "In Season",
+      "image": "./public/HealthLibrary/All/In Season/Powerful Foods.png",
+      "title": "5 Powerful Foods That Ensure Proper Blood Flow And Heart Health",
+      "description": "Blood is the fluid that delivers oxygen and nutrients to the heart, lungs and other organs of the body.",
+      "readMore": "Read more",
+      "link": "/health-library/post/foods-for-proper-blood-flow"
+    },
+    {
+      "id": 5,
+      "category": "In Season",
+      "image": "./public/HealthLibrary/All/In Season/Grapes.png",
+      "title": "Grape Seed Extract: Nutrition, Health Benefits & Uses",
+      "description": "Grape seed extract is a highly valued dietary supplement obtained from grape seeds. It is rich in antioxidants.",
+      "readMore": "Read more",
+      "link": "/health-library/post/grape-seed-extract-benefits"
+    },
+    {
+      "id": 6,
+      "category": "In Season",
+      "image": "./public/HealthLibrary/All/In Season/Bran.png",
+      "title": "Wheat Bran: Nutrition, Health Benefits, Uses And Side Effects",
+      "description": "Wheat bran is one of the three layers of the wheat grain and is an excellent source of dietary fiber.",
+      "readMore": "Read more",
+      "link": "/health-library/post/wheat-bran-benefits"
+    },
+    {
+      "id": 7,
+      "category": "In Season",
+      "image": "./public/HealthLibrary/All/In Season/Bamboo Rice.png",
+      "title": "Bamboo Rice: Nutritional Value, Health Benefits & Uses",
+      "description": "Bamboo rice is a rare and nutritious rice variety traditionally harvested from bamboo shoots.",
+      "readMore": "Read more",
+      "link": "/health-library/post/bamboo-rice-benefits"
+    },
+    {
+      "id": 8,
+      "category": "In Season",
+      "image": "./public/HealthLibrary/All/In Season/Vegan.png",
+      "title": "Does A Vegan Diet Help You Lose Weight? How It Works",
+      "description": "A healthy diet and eating habits play a crucial role in weight management. Plant-based diets may aid weight loss.",
+      "readMore": "Read more",
+      "link": "/health-library/post/vegan-diet-weight-loss"
+    },
+    {
+      "id": 9,
+      "category": "In Season",
+      "image": "./public/HealthLibrary/All/In Season/Beans.png",
+      "title": "Baby Lima Beans: Uses, Benefits, Nutrition And Side Effects",
+      "description": "Baby lima beans are packed with protein, fiber and essential nutrients that support heart and digestive health.",
+      "readMore": "Read more",
+      "link": "/health-library/post/baby-lima-beans-benefits"
+    },
+    {
+      "id": 10,
+      "category": "In Season",
+      "image": "./public/HealthLibrary/All/In Season/Low-Carb-diet.png",
+      "title": "Low-Carb Diet vs Low-Fat Diet: Which Is Better?",
+      "description": "Choosing between a low-carb and low-fat diet depends on individual health goals, lifestyle and metabolism.",
+      "readMore": "Read more",
+      "link": "/health-library/post/low-carb-vs-low-fat-diet"
+    },
+    {
+      "id": 11,
+      "category": "In Season",
+      "image": "./public/HealthLibrary/All/In Season/Tulsi.png",
+      "title": "Herbal Tea: Types, Benefits And Best Time To Drink",
+      "description": "Herbal teas are made from dried herbs, spices and flowers and offer calming and detoxifying effects.",
+      "readMore": "Read more",
+      "link": "/health-library/post/herbal-tea-benefits"
+    },
+    {
+      "id": 12,
+      "category": "In Season",
+      "image": "./public/HealthLibrary/All/In Season/Millets.png",
+      "title": "5 Must Add Millets To Boost Immunity And Digestion",
+      "description": "Millets are nutrient-dense whole grains that improve immunity, digestion and overall wellness.",
+      "readMore": "Read more",
+      "link": "/health-library/post/millets-to-boost-immunity"
+    },
+    {
+      "id": 13,
+      "category": "In Season",
+      "image": "./public/HealthLibrary/All/In Season/Raddish leaves.png",
+      "title": "Power-Packed Radish Leaves: Nutrition, Benefits And Uses",
+      "description": "Radish greens, often overlooked and discarded, are among the most nutrient-dense leafy vegetables, especially popular during winter months.",
+      "readMore": "Read more",
+      "link": "/post/21"
+    },
+    {
+      "id": 14,
+      "category": "In Season",
+      "image": "./public/HealthLibrary/All/In Season/Elaichi.png",
+      "title": "Elaichi/Cardamom: Marvellous Health Benefits Of This Spice",
+      "description": "Elaichi, commonly known as cardamom, is a popular spice used in Indian sweets and dishes and is packed with medicinal properties.",
+      "readMore": "Read more",
+      "link": "/post/22"
+    },
+    {
+      "id": 15,
+      "category": "In Season",
+      "image": "./public/HealthLibrary/All/In Season/Yucca.png",
+      "title": "Yucca Root: Health Benefits, Culinary Uses And Delicacies",
+      "description": "Yucca root, scientifically known as Yucca filamentosa, holds cultural and nutritional significance in many regions.",
+      "readMore": "Read more",
+      "link": "/post/23"
+    },
+    {
+      "id": 16,
+      "category": "In Season",
+      "image": "./public/HealthLibrary/All/In Season/LeftOver.png",
+      "title": "Is Leftover Dough Safe To Eat? Find Out Here",
+      "description": "Finding leftover dough in the refrigerator is common in many households. Learn whether it is safe to reuse it.",
+      "readMore": "Read more",
+      "link": "/post/24"
+    },
+    {
+      "id": 17,
+      "category": "In Season",
+      "image": "./public/HealthLibrary/All/In Season/Nutrition.png",
+      "title": "Hypertension Nutrition: Common FAQs Answered About Diet",
+      "description": "High blood pressure is one of the most common chronic lifestyle disorders affecting millions globally.",
+      "readMore": "Read more",
+      "link": "/post/25"
+    },
+    {
+      "id": 18,
+      "category": "In Season",
+      "image": "./public/HealthLibrary/All/In Season/Oats.png",
+      "title": "Oats vs Muesli: Which Is Healthier? Nutrition Breakdown",
+      "description": "Oats and muesli are wholesome breakfast options for weight loss and overall well-being.",
+      "readMore": "Read more",
+      "link": "/post/26"
+    },
+    {
+      "id": 19,
+      "category": "In Season",
+      "image": "./public/HealthLibrary/All/In Season/Protein.png",
+      "title": "Protein Overload: How Much Is Too Much? Daily Dosage",
+      "description": "Protein is an essential nutrient, but excess intake can cause health issues. Learn the ideal daily protein needs.",
+      "readMore": "Read more",
+      "link": "/post/27"
+    },
+    {
+      "id": 20,
+      "category": "In Season",
+      "image": "./public/HealthLibrary/All/In Season/Tulsi.png",
+      "title": "Is Tulsi Tea A Natural Remedy For Cough And Cold?",
+      "description": "Tulsi, also known as Holy Basil, is revered in Ayurveda for its medicinal and immune-boosting properties.",
+      "readMore": "Read more",
+      "link": "/post/28"
+    }
+
+  ]
+}

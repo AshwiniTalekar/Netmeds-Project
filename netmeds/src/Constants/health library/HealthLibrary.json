@@ -1,0 +1,345 @@
+{
+  "tabs": [
+    {
+      "id": "all",
+      "title": "All",
+      "items": [
+        {
+          "id": 1,
+          "image": "/HealthLibrary/All/all/irritable.png",
+          "title": "IBS",
+          "description": "Improve digestive health.",
+          "link": "#"
+        },
+        {
+          "id": 2,
+          "image": "/HealthLibrary/All/all/asthma.png",
+          "title": "Asthma Care",
+          "description": "Ayurvedic respiratory care.",
+          "link": "#"
+        },
+        {
+          "id": 3,
+          "image": "/HealthLibrary/All/all/heart.png",
+          "title": "Heart Health",
+          "description": "Tips for cardiac wellness.",
+          "link": "#"
+        },
+        {
+          "id": 4,
+          "image": "/HealthLibrary/All/all/skin.png",
+          "title": "Skin Disorders",
+          "description": "Healthy skin solutions.",
+          "link": "#"
+        },
+        {
+          "id": 5,
+          "image": "/HealthLibrary/All/all/joint.png",
+          "title": "Joint Pain",
+          "description": "Reduce inflammation naturally.",
+          "link": "#"
+        },
+        {
+          "id": 6,
+          "image": "/HealthLibrary/All/all/mental-health.png",
+          "title": "Stress & Anxiety",
+          "description": "Mental wellness guidance.",
+          "link": "#"
+        }
+      ]
+    },
+    {
+      "id": "ailments",
+      "title": "Ailments",
+      "items": [
+        {
+          "id": 1,
+          "image": "/HealthLibrary/All/all/irritable.png",
+          "title": "IBS",
+          "description": "Improve digestive health.",
+          "link": "#"
+        },
+        {
+          "id": 2,
+          "image": "/HealthLibrary/All/all/asthma.png",
+          "title": "Asthma Care",
+          "description": "Ayurvedic respiratory care.",
+          "link": "#"
+        },
+        {
+          "id": 3,
+          "image": "/HealthLibrary/All/all/heart.png",
+          "title": "Heart Health",
+          "description": "Tips for cardiac wellness.",
+          "link": "#"
+        },
+        {
+          "id": 4,
+          "image": "/HealthLibrary/All/all/skin.png",
+          "title": "Skin Disorders",
+          "description": "Healthy skin solutions.",
+          "link": "#"
+        },
+        {
+          "id": 5,
+          "image": "/HealthLibrary/All/all/joint.png",
+          "title": "Joint Pain",
+          "description": "Reduce inflammation naturally.",
+          "link": "#"
+        },
+        {
+          "id": 6,
+          "image": "/HealthLibrary/All/all/mental-health.png",
+          "title": "Stress & Anxiety",
+          "description": "Mental wellness guidance.",
+          "link": "#"
+        }
+      ]
+    },
+
+    {
+      "id": "food",
+      "title": "Food",
+      "items": [
+        {
+          "id": 1,
+          "image": "/HealthLibrary/Food/spring-water.png",
+          "title": "Spring Water Benefits",
+          "description": "Hydration and health benefits.",
+          "link": "#"
+        },
+        {
+          "id": 2,
+          "image": "/HealthLibrary/Food/fruits.png",
+          "title": "Seasonal Fruits",
+          "description": "Nutrient-rich fruits.",
+          "link": "#"
+        },
+        {
+          "id": 3,
+          "image": "/HealthLibrary/Food/superfoods.png",
+          "title": "Superfoods",
+          "description": "Boost immunity naturally.",
+          "link": "#"
+        },
+        {
+          "id": 4,
+          "image": "/HealthLibrary/Food/immunity.png",
+          "title": "Immunity Foods",
+          "description": "Strengthen immune system.",
+          "link": "#"
+        },
+        {
+          "id": 5,
+          "image": "/HealthLibrary/Food/weight-loss.png",
+          "title": "Weight Loss Diet",
+          "description": "Healthy diet tips.",
+          "link": "#"
+        },
+        {
+          "id": 6,
+          "image": "/HealthLibrary/Food/recipes.png",
+          "title": "Healthy Recipes",
+          "description": "Nutritious meal ideas.",
+          "link": "#"
+        }
+      ]
+    },
+
+    {
+      "id": "beauty-fitness",
+      "title": "Beauty & Fitness",
+      "items": [
+        {
+          "id": 1,
+          "image": "/HealthLibrary/Beauty/skin.png",
+          "title": "Skin Care",
+          "description": "Glowing skin tips.",
+          "link": "#"
+        },
+        {
+          "id": 2,
+          "image": "/HealthLibrary/Beauty/hair.png",
+          "title": "Hair Care",
+          "description": "Strong & shiny hair.",
+          "link": "#"
+        },
+        {
+          "id": 3,
+          "image": "/HealthLibrary/Beauty/fitness.png",
+          "title": "Fitness Routine",
+          "description": "Daily workout tips.",
+          "link": "#"
+        },
+        {
+          "id": 4,
+          "image": "/HealthLibrary/Beauty/weight.png",
+          "title": "Weight Management",
+          "description": "Healthy body goals.",
+          "link": "#"
+        },
+        {
+          "id": 5,
+          "image": "/HealthLibrary/Beauty/makeup.png",
+          "title": "Makeup Tips",
+          "description": "Simple beauty hacks.",
+          "link": "#"
+        },
+        {
+          "id": 6,
+          "image": "/HealthLibrary/Beauty/grooming.png",
+          "title": "Personal Grooming",
+          "description": "Daily grooming essentials.",
+          "link": "#"
+        }
+      ]
+    },
+
+    {
+      "id": "wellness",
+      "title": "Wellness",
+      "items": [
+        {
+          "id": 1,
+          "image": "/HealthLibrary/Wellness/ayurveda.png",
+          "title": "Ayurveda",
+          "description": "Traditional healing practices.",
+          "link": "#"
+        },
+        {
+          "id": 2,
+          "image": "/HealthLibrary/Wellness/mental.png",
+          "title": "Mental Wellness",
+          "description": "Healthy mind tips.",
+          "link": "#"
+        },
+        {
+          "id": 3,
+          "image": "/HealthLibrary/Wellness/sleep.png",
+          "title": "Sleep Health",
+          "description": "Better sleep habits.",
+          "link": "#"
+        },
+        {
+          "id": 4,
+          "image": "/HealthLibrary/Wellness/stress.png",
+          "title": "Stress Relief",
+          "description": "Manage daily stress.",
+          "link": "#"
+        },
+        {
+          "id": 5,
+          "image": "/HealthLibrary/Wellness/women.png",
+          "title": "Women’s Health",
+          "description": "Wellness for women.",
+          "link": "#"
+        },
+        {
+          "id": 6,
+          "image": "/HealthLibrary/Wellness/immunity.png",
+          "title": "Immunity Care",
+          "description": "Boost body resistance.",
+          "link": "#"
+        }
+      ]
+    },
+
+    {
+      "id": "in-the-news",
+      "title": "In The News",
+      "items": [
+        {
+          "id": 1,
+          "image": "/HealthLibrary/News/medical.png",
+          "title": "Medical Updates",
+          "description": "Latest medical news.",
+          "link": "#"
+        },
+        {
+          "id": 2,
+          "image": "/HealthLibrary/News/research.png",
+          "title": "Health Research",
+          "description": "New discoveries.",
+          "link": "#"
+        },
+        {
+          "id": 3,
+          "image": "/HealthLibrary/News/covid.png",
+          "title": "Covid News",
+          "description": "Covid-related updates.",
+          "link": "#"
+        },
+        {
+          "id": 4,
+          "image": "/HealthLibrary/News/govt.png",
+          "title": "Govt Health Schemes",
+          "description": "Public health initiatives.",
+          "link": "#"
+        },
+        {
+          "id": 5,
+          "image": "/HealthLibrary/News/trending.png",
+          "title": "Trending Health Topics",
+          "description": "Popular health stories.",
+          "link": "#"
+        },
+        {
+          "id": 6,
+          "image": "/HealthLibrary/News/awareness.png",
+          "title": "Health Awareness",
+          "description": "Public awareness articles.",
+          "link": "#"
+        }
+      ]
+    },
+
+    {
+      "id": "pet-care",
+      "title": "Pet Care",
+      "items": [
+        {
+          "id": 1,
+          "image": "/HealthLibrary/Pet/nutrition.png",
+          "title": "Pet Nutrition",
+          "description": "Healthy pet food tips.",
+          "link": "#"
+        },
+        {
+          "id": 2,
+          "image": "/HealthLibrary/Pet/diseases.png",
+          "title": "Pet Diseases",
+          "description": "Common pet illnesses.",
+          "link": "#"
+        },
+        {
+          "id": 3,
+          "image": "/HealthLibrary/Pet/grooming.png",
+          "title": "Pet Grooming",
+          "description": "Grooming essentials.",
+          "link": "#"
+        },
+        {
+          "id": 4,
+          "image": "/HealthLibrary/Pet/training.png",
+          "title": "Pet Training",
+          "description": "Training basics.",
+          "link": "#"
+        },
+        {
+          "id": 5,
+          "image": "/HealthLibrary/Pet/vaccine.png",
+          "title": "Pet Vaccination",
+          "description": "Vaccination schedule.",
+          "link": "#"
+        },
+        {
+          "id": 6,
+          "image": "/HealthLibrary/Pet/general.png",
+          "title": "General Pet Care",
+          "description": "Daily care tips.",
+          "link": "#"
+        }
+      ]
+    }
+  ]
+}
